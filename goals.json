@@ -19893,5 +19893,23 @@
         "time": "16:47",
         "jersey": "Red",
         "result": 0
+    },
+    {
+        "goal": 931,
+        "link": "/",
+        "team": "Calgary Flames",
+        "goalie": "Dustin Wolf",
+        "a1": "Cole Hutson",
+        "a2": "Dylan Strome",
+        "month": 12,
+        "day": 5,
+        "year": 2026,
+        "search": "",
+        "league": 1,
+        "hoa": 0,
+        "period": 2,
+        "time": "19:13",
+        "jersey": "White",
+        "result": 1
     }
 ]
