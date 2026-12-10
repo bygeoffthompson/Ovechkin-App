@@ -18,13 +18,11 @@
     "dotw": "VPVÄ",
     "watchA": "Katso",
     "goal": "Maali",
-    "otd": "TÄNÄÄN",
-    "year": "Vuosi",
+    "otd": "Tänä Päivänä",
     "noGoals": "Ei Maaleja",
     "voted": "Äänestit Maalia {{goalId}}",
     "votePrompt": "Äänestä suosikkiasi",
-    "lastSeason": "Tämä NHL-kausi On Ovechkinin Viimeinen",
-    "readMore": "Lue Lisää"
+    "lastSeason": "Tämä on Ovechkinin Viimeinen NHL-kausi"
   },
   "noResults": {
     "title": "Ei Tuloksia",

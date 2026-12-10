@@ -18,13 +18,11 @@
     "dotw": "DDS",
     "watchA": "Ver un",
     "goal": "Gol",
-    "otd": "HOY",
-    "year": "Año",
+    "otd": "En Este Día",
     "noGoals": "Sin Goles",
     "voted": "Votaste por el Gol {{goalId}}",
     "votePrompt": "Vota por tu favorito",
-    "lastSeason": "Esta Temporada de la NHL Será la Última de Ovechkin",
-    "readMore": "Leer Más"
+    "lastSeason": "Esta es la Última Temporada NHL de Ovechkin"
   },
   "noResults": {
     "title": "Sin Resultados",

@@ -18,13 +18,11 @@
     "dotw": "VDAG",
     "watchA": "Se ett",
     "goal": "Mål",
-    "otd": "IDG",
-    "year": "År",
+    "otd": "Denna Dag",
     "noGoals": "Inga Mål",
     "voted": "Du röstade på Mål {{goalId}}",
     "votePrompt": "Rösta på din favorit",
-    "lastSeason": "Denna NHL-säsong Blir Ovechkins Sista",
-    "readMore": "Läs Mer"
+    "lastSeason": "Detta är Ovechkins Sista NHL-säsong"
   },
   "noResults": {
     "title": "Inga Resultat",

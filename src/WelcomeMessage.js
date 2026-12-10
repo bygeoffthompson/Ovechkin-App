@@ -2,6 +2,8 @@ import {useTranslation} from 'react-i18next'
 import {useOnThisDay} from './useOnThisDay'
 import {random, LEAGUE} from './constants'
 
+const teamCity = (team) => team.split(' ')[0]
+
 export default function WelcomeMessage({jsonData, onGoalSelect, votedGoalId, onSearchLink}) {
     const {t} = useTranslation()
     const { onThisDayGoals, month, day, dotwName, dotwMatches } = useOnThisDay(jsonData)
@@ -15,18 +17,18 @@ export default function WelcomeMessage({jsonData, onGoalSelect, votedGoalId, onS
                     <span>{t('welcome.toWatchGoals')}</span></p>
             </div>
             <hr className="my-3"/>
-            <div className="alert alert-danger d-inline-block m-0" role="alert">
-                {t('welcome.lastSeason')} (<a href="https://www.nhl.com/capitals/news/alex-ovechkin-announces-2026-27-will-be-his-final-nhl-season" rel="noreferrer" target="_blank">{t('welcome.readMore')}</a>)
+            <div className="alert alert-warning d-inline-block m-0" role="alert">
+                {t('welcome.lastSeason')}
             </div>
             <hr className="my-3"/>
             {onThisDayGoals.length > 0 ? (
                 <div className="align-items-center d-flex flex-row flex-wrap gap-3">
-                    <span className="h6 m-0">{t('welcome.otd')}</span><span className="badge p-2">{month}/{day}</span>
-                    <p className="m-0">{t('welcome.year')}</p>
+                    <span className="h6 m-0">{t('welcome.otd')}</span>
+                    <button className="button mw-0" disabled>{`${month}/${day}`}</button>
                     {onThisDayGoals.map(goal => (
-                        <button className="button" data-ga={`${goal.year} ${LEAGUE[goal.league]}`} key={goal.goal} onClick={() => onGoalSelect(goal.goal)}
-                                title={`${goal.year} ${t(`leagueLabel.${goal.league}`)}`} type="button">
-                            {goal.year} {t(`leagueLabel.${goal.league}`)}
+                        <button className="button" data-ga={`${String(goal.year)} ${teamCity(goal.team)}`} key={goal.goal} onClick={() => onGoalSelect(goal.goal)}
+                                title={`${String(goal.year)} ${teamCity(goal.team)}`} type="button">
+                            {String(goal.year)} {teamCity(goal.team)}
                         </button>
                     ))}
                 </div>

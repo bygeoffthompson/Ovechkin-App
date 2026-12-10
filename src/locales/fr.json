@@ -18,13 +18,11 @@
     "dotw": "JDLS",
     "watchA": "Voir un",
     "goal": "But",
-    "otd": "AJD",
-    "year": "Année",
+    "otd": "En Ce Jour",
     "noGoals": "Aucun But",
     "voted": "Vous avez voté pour le But {{goalId}}",
     "votePrompt": "Votez pour votre favori",
-    "lastSeason": "Cette Saison NHL Sera la Dernière d'Ovechkin",
-    "readMore": "Lire Plus"
+    "lastSeason": "C'est la Dernière Saison NHL d'Ovechkin"
   },
   "noResults": {
     "title": "Aucun Résultat",

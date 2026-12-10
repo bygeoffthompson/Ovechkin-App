@@ -18,13 +18,11 @@
     "dotw": "DOTW",
     "watchA": "Watch a",
     "goal": "Goal",
-    "otd": "OTD",
-    "year": "Year",
+    "otd": "On This Day",
     "noGoals": "No Goals",
     "voted": "You voted for Goal {{goalId}}",
     "votePrompt": "Vote for your favorite",
-    "lastSeason": "This NHL Season Will Be Ovechkin's Last",
-    "readMore": "Read More"
+    "lastSeason": "This is Ovechkin's Final NHL Season"
   },
   "noResults": {
     "title": "No Results",

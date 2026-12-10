@@ -50,6 +50,10 @@
     background: #111;
 }
 
+.mw-0 {
+    min-width: 0 !important;
+}
+
 .text-red {
     color: #C8102E !important;
 }
