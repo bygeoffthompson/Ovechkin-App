@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/static/css/main.d7b8e630.css",
-    "main.js": "/static/js/main.970b2c8c.js",
+    "main.css": "/static/css/main.16c99fc4.css",
+    "main.js": "/static/js/main.8d6322ec.js",
     "static/js/279.f274f00d.chunk.js": "/static/js/279.f274f00d.chunk.js",
     "static/media/ice-dark.jpg": "/static/media/ice-dark.242c5db446224fd7a346.jpg",
     "service-worker.js": "/service-worker.js",
     "index.html": "/index.html",
-    "main.d7b8e630.css.map": "/static/css/main.d7b8e630.css.map",
-    "main.970b2c8c.js.map": "/static/js/main.970b2c8c.js.map",
+    "main.16c99fc4.css.map": "/static/css/main.16c99fc4.css.map",
+    "main.8d6322ec.js.map": "/static/js/main.8d6322ec.js.map",
     "279.f274f00d.chunk.js.map": "/static/js/279.f274f00d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d7b8e630.css",
-    "static/js/main.970b2c8c.js"
+    "static/css/main.16c99fc4.css",
+    "static/js/main.8d6322ec.js"
   ]
 }
