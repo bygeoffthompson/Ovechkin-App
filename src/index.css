@@ -16,7 +16,7 @@
     }
 }
 
-#search-click {
+.click-search {
     position: relative;
     z-index: 3;
 }
@@ -103,7 +103,7 @@ form {
         z-index: 2;
     }
 
-    #search-click {
+    .click-search {
         background: #FFF;
     }
 }
