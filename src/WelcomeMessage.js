@@ -2,7 +2,7 @@ import {useTranslation} from 'react-i18next'
 import {useOnThisDay} from './useOnThisDay'
 import {random, LEAGUE} from './constants'
 
-const teamCity = (team) => team.split(' ')[0]
+const teamCity = (team) => { const parts = team.split(' '); return parts[0] === 'New' ? parts[2] : parts[0] }
 
 export default function WelcomeMessage({jsonData, onGoalSelect, votedGoalId, onSearchLink}) {
     const {t} = useTranslation()
