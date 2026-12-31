@@ -19933,5 +19933,23 @@
         "time": "9:40",
         "jersey": "White",
         "result": 1
+    },
+    {
+        "goal": 933,
+        "link": "/",
+        "team": "Columbus Blue Jackets",
+        "goalie": "Cam Talbot",
+        "a1": "Dylan Strome",
+        "a2": "Vincent Desharnais",
+        "month": 12,
+        "day": 31,
+        "year": 2026,
+        "search": "New Years Eve",
+        "league": 1,
+        "hoa": 0,
+        "period": 2,
+        "time": "2:18",
+        "jersey": "White",
+        "result": 1
     }
 ]
